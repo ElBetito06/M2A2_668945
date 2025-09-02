@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<head>
+    <title>
+        Registro para un Torneo de Videojuegos
+    </title>
+</head>
+
+<body>
+    <h1>
+        Registro para un Torneo de Videojuegos
+    </h1>
+    <form action="post">
+
+        <table border="1" cellpadding = "6">
+            <tbody>
+                <tr>
+                    <th>
+                        Nombre del jugador
+                    </th>
+
+                    <td>
+                        <input type="text" placeholder="Nombre" minlength="3" maxlength="15" required>
+
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>
+                        Correo electrónico
+                    </th>
+
+                    <td>
+                        <input type="email" placeholder="ejemplo@correo.com" required>
+                        
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>
+                        Edada
+                    </th>
+
+                    <td>
+                        <input type="number" min="12" max="40" required>
+                        
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>
+                        Nickname
+                    </th>
+
+                    <td>
+                        <input type="text" placeholder="Nickname" pattern="[A-Za-z0-9]"  required>
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <th>
+                        Categoría
+                    </th>
+
+                    <td>
+                        <fieldset>
+                            <label>
+                            <input type ="radio" name = "Categoría" value = "principiante" required>
+                            Principiante
+                            </label>
+                            <br>
+                            <label>
+                            <input type ="radio" name = "Categoría" value = "intermedio" required>
+                            Intermedio
+                            </label>
+                            <br>
+                            <label>
+                            <input type ="radio" name = "Categoría" value = "experto" required>
+                            Experto
+                            </label>
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>
+                        Juegos favoritos
+                    </th>
+                        <td>
+                            <fieldset>                
+                                <label>
+                                    <input type="checkbox" name="juegos" value="Halo 3"> 
+                                    Halo 3
+                                </label>
+                                <br>
+                                <label>
+                                    <input type="checkbox" name="juegos" value="Balatro"> 
+                                    Balatro
+                                </label>
+                                <br>
+                                <label>
+                                    <input type="checkbox" name="juegos" value="Valorant"> 
+                                    Valorant
+                                </label>
+                                <br>
+                            </fieldset>
+                        </td>
+                </tr>
+
+                    <tr>
+                    <th>
+                    <label for="fecha">
+                        Fecha de inscripción
+                    </label>  
+                    </th>
+                    <td>
+                    <input id="fecha" type="date" min="2025-01-01" max="2025-12-31" required>
+                    </td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="2" align="center">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Restablecer">
+                    </td>
+                </tr>
+            </tfoot>
+            
+        </table>
+      </form>
+    </div>
+</body>
+
+
+
